@@ -3,7 +3,7 @@
     {
       "port": 8080,
       "protocol": "vless",
-      "settings": {155.117.183.99
+      "settings":155.117.183.99
         "decryption": "none",
         "clients": [
           {
